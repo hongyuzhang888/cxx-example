@@ -1,4 +1,4 @@
-#[[没有 Git 仓库 → 永远拿不到哈希！
+#[[没有 Git 仓库 → 永远拿不到哈希！第二次提交
 git init
 git add .
 git commit -m "first commit"
